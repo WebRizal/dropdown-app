@@ -1,0 +1,5 @@
+cctv_ai_system/
+│
+├── app.py                # Logika Backend dan AI
+└── templates/
+    └── index.html        # Tampilan Website
